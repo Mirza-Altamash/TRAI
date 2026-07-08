@@ -12,7 +12,11 @@ import reportRoutes from "./routes/reportRoutes";
 const app = express();
 
 app.use(cors({
-  origin: "*", // Adjust as necessary
+  origin: [
+    process.env.CORS_ORIGIN || "http://192.168.7.251:8085",
+    "http://localhost:8085", 
+    "http://127.0.0.1:8085"
+  ],
   credentials: true
 }));
 app.use(express.json());

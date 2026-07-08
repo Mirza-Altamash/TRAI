@@ -23,15 +23,8 @@ if (!fs.existsSync(uploadsDir)) {
 
 // Connect to MongoDB and start listening
 connectDB().then(async () => {
-  // Check if database needs seeding
-  const count = await Employee.countDocuments();
-  if (count === 0) {
-    console.log("No employees found. Seeding initial data...");
-    await seedDatabase();
-  }
-
-  server.listen(env.PORT, () => {
-    console.log(`TRAI API Server running in ${env.NODE_ENV} mode on port ${env.PORT}`);
+  server.listen(env.PORT, env.HOST, () => {
+    console.log(`TRAI API Server running in ${env.NODE_ENV} mode on ${env.HOST}:${env.PORT}`);
     // Start auto-close job
     startAutoCloseJob();
   });

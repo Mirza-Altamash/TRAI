@@ -6,7 +6,11 @@ let io: SocketIOServer | null = null;
 export function initSocket(server: HTTPServer): SocketIOServer {
   io = new SocketIOServer(server, {
     cors: {
-      origin: "*",
+      origin: [
+        process.env.CORS_ORIGIN || "http://192.168.7.251:8085",
+        "http://localhost:8085", 
+        "http://127.0.0.1:8085"
+      ],
       methods: ["GET", "POST", "PUT", "DELETE"],
     },
   });

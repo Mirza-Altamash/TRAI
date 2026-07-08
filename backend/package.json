@@ -21,6 +21,7 @@
     "node-cron": "^3.0.3",
     "pdfkit": "^0.19.1",
     "socket.io": "^4.7.4",
+    "trai-citizen-hub-monorepo": "file:..",
     "xlsx": "^0.18.5"
   },
   "devDependencies": {
