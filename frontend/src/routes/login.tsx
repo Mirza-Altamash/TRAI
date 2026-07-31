@@ -107,8 +107,8 @@ function LoginPage() {
 
           {/* Header Area */}
           <div className="relative flex items-center gap-4 z-10">
-            <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#FFB800] shadow-lg">
-              <Landmark className="h-7 w-7 text-[#00275C]" />
+            <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-white shadow-lg p-1.5">
+              <img src="/TRAI.svg" alt="TRAI Logo" className="h-full w-full object-contain" />
             </div>
             <div>
               <div className="text-base font-extrabold tracking-wider uppercase text-white">
@@ -209,7 +209,7 @@ function LoginPage() {
           <div className="w-full max-w-md space-y-8 rounded-2xl border border-slate-200 bg-white p-8 md:p-10 shadow-xl border-t-4 border-t-[#00448B] relative z-10">
             {/* Small Brand Indicator for Mobile View */}
             <div className="flex items-center gap-2.5 lg:hidden pb-2 border-b border-slate-100">
-              <Landmark className="h-5 w-5 text-[#00448B]" />
+              <img src="/TRAI.svg" alt="TRAI Logo" className="h-6 w-auto object-contain" />
               <div>
                 <div className="text-xs font-bold text-slate-800 tracking-wide">
                   TRAI CITIZEN HUB
